@@ -1,1 +1,3 @@
-[Jupyter Notebooks do livro "Hands-on Machine Learning with Scikit-Learn, Keras and TensorFlow (3rd edition)"URL](https://github.com/ageron/handson-ml3)
+- [Jupyter Notebooks do livro "Hands-on Machine Learning with Scikit-Learn, Keras and TensorFlow (3rd edition)"URL](https://github.com/ageron/handson-ml3)
+- FACELI, K.; LORENA, A.; GAMA, J.; ALMEIDA, T.; CARVALHO, A. Inteligência Artificial - Uma Abordagem de Aprendizado de Máquina. 2ª Ed. LTC, 2021.
+- RUSSELL, S.; NORVIG, P. Inteligência artificial. 4ª ed. GEN LTC, 2023.
