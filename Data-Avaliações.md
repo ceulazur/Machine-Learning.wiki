@@ -4,7 +4,7 @@ Testes e Trabalhos Práticos (TPs)• Teste 1 – 06/05/2025 (terça)
 - TP2 – 23/06/2025 (segunda)
 - Teste 3 – 22/07/2025 (terça)
 - TP3 – 28/07/2025 (segunda)
-Datacamps
+Datacamps (entregas sempre nas terças)
 1. 08/04 - Understanding Machine Learning
 2. 15/04 - Supervised Learning with scikit-learn
 3. 22/04 - Preprorcessing for Machine Learning in Python
